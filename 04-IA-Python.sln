@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "04-IA-Python", "04-IA-Python\04-IA-Python.pyproj", "{BD4FCAA7-277E-4233-BCF3-7F92C90A2A33}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BD4FCAA7-277E-4233-BCF3-7F92C90A2A33}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BD4FCAA7-277E-4233-BCF3-7F92C90A2A33}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BDEB6075-558E-4B5E-8A1C-DF29EF6F37E6}
+	EndGlobalSection
+EndGlobal
